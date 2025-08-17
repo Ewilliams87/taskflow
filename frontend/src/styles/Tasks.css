@@ -1,0 +1,30 @@
+.tasks-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.tasks-title {
+  font-size: 5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #5a6e8a; /* Dark gray */
+}
+
+.tasks-form {
+  margin-bottom: 200px;
+}
+
+.tasks-empty {
+  color: #6b7280; /* Gray */
+  font-size: 1rem;
+  margin-top: 20px;
+}
+
+.tasks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
