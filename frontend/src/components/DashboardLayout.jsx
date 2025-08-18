@@ -1,41 +1,27 @@
 import { NavLink } from "react-router-dom";
+import '../styles/DashboardLayout.css'; // Import CSS
 
 export default function DashboardLayout({ children }) {
   return (
-    <div className="flex min-h-screen bg-gray-100">
+    <div className="dashboard-layout">
       {/* Sidebar */}
-      <aside className="w-64 bg-blue-800 text-white p-6 flex flex-col">
-        <h1 className="text-2xl font-bold mb-6"></h1>
-        <nav className="flex flex-col gap-3">
-          <NavLink
-            to="/dashboard"
-            className={({ isActive }) =>
-              `hover:bg-blue-700 px-3 py-2 rounded ${isActive ? "bg-blue-900" : ""}`
-            }
-          >
+      
+        <h1 className="sidebar-title">TaskFlow</h1>
+        <nav className="sidebar-nav">
+          <NavLink to="/dashboard" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>
             Dashboard
           </NavLink>
-          <NavLink
-            to="/tasks"
-            className={({ isActive }) =>
-              `hover:bg-blue-700 px-3 py-2 rounded ${isActive ? "bg-blue-900" : ""}`
-            }
-          >
+          <NavLink to="/tasks" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>
             My Tasks
           </NavLink>
-          <NavLink
-            to="/admin"
-            className={({ isActive }) =>
-              `hover:bg-blue-700 px-3 py-2 rounded ${isActive ? "bg-blue-900" : ""}`
-            }
-          >
+          <NavLink to="/admin" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>
             Admin Panel
           </NavLink>
         </nav>
-      </aside>
+      
 
       {/* Main content */}
-      <main className="flex-1 p-6 flex items-center justify-center">
+      <main className="main-content">
         {children}
       </main>
     </div>

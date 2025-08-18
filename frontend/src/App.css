@@ -40,3 +40,36 @@
 .read-the-docs {
   color: #888;
 }
+.center-screen {
+  display: flex;
+  align-items: center;   /* vertical centering */
+  justify-content: center; /* horizontal centering */
+  min-height: 60vh;     /* full viewport height */
+  text-align: center;
+}
+
+.center-screen h1 {
+  font-size: 5.2em;
+  line-height: 1.1;
+  margin: 0; /* reset default margin */
+}
+
+nav {
+  display: flex;
+  justify-content: space-between; /* spreads items across the container */
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #4961af; /* blue background */
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px 10px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #60a5fa; /* lighter blue on hover */
+}

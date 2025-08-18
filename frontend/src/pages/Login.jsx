@@ -2,6 +2,7 @@ import { useState, useContext } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
 import { AuthContext } from "../context/AuthContext";
+import '../styles/Login.css'; // Import custom CSS
 
 function Login() {
   const [email, setEmail] = useState("");
@@ -21,14 +22,24 @@ function Login() {
   };
 
   return (
-    <form onSubmit={handleSubmit} className="p-4">
-      <h2 className="text-xl font-bold mb-2">Login</h2>
-      <input className="border p-2 block mb-2" placeholder="Email"
-        value={email} onChange={(e) => setEmail(e.target.value)} />
-      <input className="border p-2 block mb-2" placeholder="Password" type="password"
-        value={password} onChange={(e) => setPassword(e.target.value)} />
-      <button className="bg-blue-500 text-white px-4 py-2">Login</button>
-    </form>
+    <div className="login-page">
+      <form onSubmit={handleSubmit} className="login-form">
+        <h2>Login</h2>
+        <input
+          type="email"
+          placeholder="Email"
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+        />
+        <input
+          type="password"
+          placeholder="Password"
+          value={password}
+          onChange={(e) => setPassword(e.target.value)}
+        />
+        <button type="submit">Login</button>
+      </form>
+    </div>
   );
 }
 

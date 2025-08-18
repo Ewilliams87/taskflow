@@ -8,7 +8,7 @@ import Dashboard from './pages/Dashboard';
 import Admin from  './pages/Admin';
 import Tasks from "./pages/Tasks";
 import DashboardLayout from "./components/DashboardLayout";
-
+import './App.css';
 
 
 function App() {
@@ -30,7 +30,7 @@ function App() {
       </nav>
 
       <Routes>
-  <Route path="/" element={<h1 className="p-4">Welcome to TaskFlow</h1>} />
+  <Route path="/" element={<h1 className="center-screen">Welcome to TaskFlow</h1>} />
   <Route path="/login" element={<Login />} />
   <Route path="/register" element={<Register />} />
 
