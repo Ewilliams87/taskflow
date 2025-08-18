@@ -1,27 +1,21 @@
-import { NavLink } from "react-router-dom";
-import '../styles/DashboardLayout.css'; // Import CSS
+import { Link } from "react-router-dom";
+import '../styles/DashboardLayout.css'; // Sidebar CSS
 
 export default function DashboardLayout({ children }) {
   return (
-    <div className="dashboard-layout">
+    <div className="dashboard-page">
       {/* Sidebar */}
-      
-        <h1 className="sidebar-title">TaskFlow</h1>
+      <aside className="sidebar">
+        <h2 className="">TaskFlow</h2>
         <nav className="sidebar-nav">
-          <NavLink to="/dashboard" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>
-            Dashboard
-          </NavLink>
-          <NavLink to="/tasks" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>
-            My Tasks
-          </NavLink>
-          <NavLink to="/admin" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>
-            Admin Panel
-          </NavLink>
+          <Link to="/dashboard">Dashboard</Link>
+          <Link to="/tasks">Tasks</Link>
+          <Link to="/admin">Admin</Link>
         </nav>
-      
+      </aside>
 
-      {/* Main content */}
-      <main className="main-content">
+      {/* Main Content */}
+      <main className="dashboard-content">
         {children}
       </main>
     </div>
